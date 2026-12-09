@@ -10,7 +10,7 @@
 <!-- AUTO-SYNC:BADGES:END -->
 
 <!-- AUTO-SYNC:UPDATED:START -->
-> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt)
+> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-09 09:26 CST
 <!-- AUTO-SYNC:UPDATED:END -->
 
 ---
@@ -32,9 +32,9 @@
 <!-- AUTO-SYNC:COLLECTIONS:START -->
 | 专题合集 | 内容说明 |
 | :--- | :--- |
-| [**零基础用AI搓出能上线的网站（国内免费工具版）**](https://dsw.wyfcode.com/collections/3) | 全用国内直接能开的免费AI工具和模型，从零做出第一个网页，改掉丑界面、做换肤和手机适配，最后加上登录和数据库。 |
-| [**个人网站上线与便宜云主机省钱避坑指南**](https://dsw.wyfcode.com/collections/4) | 先教0元白嫖上公网，再讲几十元一年的云主机选购与防续费坑，最后用 1Panel 点鼠标搞定域名和 HTTPS。 |
-| [**开源项目与AI Skill国内无痛下载使用库**](https://dsw.wyfcode.com/collections/5) | 解决国内 GitHub 打不开、Docker 报错与 AI Skill 配置问题，持续整理亲测顺手的开源工具清单。 |
+| [**零基础用AI搓出能上线的网站（国内免费工具版）**](https://dsw.wyfcode.com/collections/3) | 不讲空道理，全用国内直接能开的免费AI工具和模型。从连代码都没写过开始，先做出第一个能打开的网页，再改掉丑界面、做换肤和手机适配，最后加上登录和数据库，一步步搓出能真正用的网站。 |
+| [**个人网站上线与便宜云主机省钱避坑指南**](https://dsw.wyfcode.com/collections/4) | 网站在自己电脑上跑通了，怎么发给别人看？先教0元白嫖上公网的法子，再讲带后端的网站怎么挑几十块钱一年的便宜云主机、怎么避开续费坑，最后用国产免费面板点鼠标搞定域名和HTTPS。 |
+| [**开源项目与AI Skill国内无痛下载使用库**](https://dsw.wyfcode.com/collections/5) | 用AI做项目经常要装开源工具和Skill，但国内经常打不开GitHub、装完报错也不知道咋办。这里整理了什么是Skill、国内怎么稳稳下载配置，以及亲测真顺手的免费开源工具清单。 |
 | [**12 款纯浏览器本地开发工具箱（免登录）**](https://dsw.wyfcode.com/tools) | JSON 格式化、时间戳、正则、二维码等，所有运算在浏览器本地完成，0 数据上传 |
 <!-- AUTO-SYNC:COLLECTIONS:END -->
 
@@ -43,7 +43,32 @@
 ## 📚 最新实战教程与开源项目国内避坑清单（按最新自动同步）
 
 <!-- AUTO-SYNC:GUIDES:START -->
-- 等待首次 GitHub Actions 自动同步...
+- [**academy-guide：让 Claude 回答完再精准推荐 Academy 课程**](https://dsw.wyfcode.com/cards/229)  
+  academy-guide 是 anthropics/skills 仓库中的 Claude 技能，用于在用户询问 Claude 或 Claude 产品「怎么用、如何入门、能做什么」时，于正常回答末尾顺带推荐 C…
+- [**Uptime Kuma 自托管监控：Docker 五分钟搭起站点宕机告警，替代 UptimeRobot**](https://dsw.wyfcode.com/cards/228)  
+  Uptime Kuma 是一款开源的 fancy 自托管监控工具（MIT，GitHub 9.5 万星），可监控 HTTP(s)、TCP、关键词、JSON 查询、Websocket、Ping、DNS 记录、Pus…
+- [**Stirling-PDF：自建开源 PDF 工具箱，50+ 工具文档不出内网**](https://dsw.wyfcode.com/cards/227)  
+  Stirling-PDF 是 GitHub 上近 10 万 Star 的开源 PDF 平台，提供合并拆分、编辑签名、脱敏涂黑、格式转换、OCR、压缩等 50+ 工具，并几乎为每个工具配套 REST API，可做…
+- [**纯小白防懵字典：用AI做网站绕不开的12个黑话大白话翻译（附黑框怎么打开）**](https://dsw.wyfcode.com/cards/208)  
+  看AI建站、部署或开源教程时，最让人头大的不是步骤难，而是动不动冒出“打开终端”“npm install”“localhost”“反向代理”“A记录”这些黑话。这篇专门写给完全没接触过编程的新手，用生活里的大白…
+- [**个人做网站亲测顺手的5类免费开源工具与AI Skill清单（持续补充）**](https://dsw.wyfcode.com/cards/207)  
+  网上各种“100个必装开源神器”收藏了根本不会看。这里只挑我自己用AI从零搓网站、部署上线全过程里真正反复用上的 5 类免费开源好物和 Skill 方向：涵盖界面组件、图标字体、服务器运维、排错检查和实用脚本…
+- [**GitHub打不开、下载慢、装完报错？国内无痛用开源项目与Skill避坑指南**](https://dsw.wyfcode.com/cards/206)  
+  网上好用的开源网站模板、小工具和AI Skill一大把，但新手在国内一上手就撞三堵墙：GitHub 网页打不开、git clone 几 KB 龟速断线、npm/pip 装依赖刷满屏红字报错。这篇把我平时在国内顺…
+- [**AI编程效率翻倍的秘密：大白话讲懂什么是Skill，小白3分钟装好第一个**](https://dsw.wyfcode.com/cards/205)  
+  最近刷AI编程视频，总有人提给AI装各种Skill，新手一听感觉高深莫测。其实说白了，Skill就是一个普通的文件夹，里面放着一份写好规矩的 Markdown 说明书（SKILL.md）和几个现成小脚本。你把它…
+- [**小白也能跑通的服务器上线流程：1Panel免费面板+域名+HTTPS一键搞定**](https://dsw.wyfcode.com/cards/204)  
+  买完云主机，对着黑漆漆的命令行窗口不知所措，是90%新手卡死的地方。其实个人维护小站完全没必要手敲几百行 Nginx 配置，装一个国产开源免费的 1Panel 面板（或宝塔面板），在浏览器里点点鼠标就能装好 D…
+- [**带后端的网站怎么选服务器？个人几十块一年的云主机选购与避坑清单**](https://dsw.wyfcode.com/cards/203)  
+  一旦你的网站有了用户注册、发帖、数据库这些后端功能，就需要一台24小时开机的云主机。新手去云厂商官网一眼望去全是黑话：ECS、轻量、突发性能、带宽、流量包，一不小心就买贵好几倍。这篇全用大白话帮你理清个人小站该…
+- [**0元上线！AI搓出来的网页，3分钟免费部署到公网（国内访问快、免买服务器）**](https://dsw.wyfcode.com/cards/202)  
+  很多新手刚用AI做好第一个网页，以为上线就必须先花几百块买服务器、学Linux命令、跑备案，直接被吓退了。其实如果你的网站是纯前端页面（或者简单的展示页、小工具站），根本不用花一分钱买服务器！国内大厂就有免费静…
+- [**从静态页到真网站：让AI帮你加上登录、数据库和后端不改崩的5条经验**](https://dsw.wyfcode.com/cards/201)  
+  纯前端页面只能自己看，想做成别人能注册登录、能发帖留言的真网站，就得上后端和数据库。新手最容易犯的错，是让AI一口气把整个系统全写出来，结果到处报错越改越崩。这篇把我自己用AI搓完整社区踩过的坑总结成5个实在步…
+- [**别再让AI做出一股“作业味”：用免费国产IDE改出好看界面和多套主题**](https://dsw.wyfcode.com/cards/200)  
+  用网页版AI搓完第一个页面后，很多人会发现两个问题：一是代码一长复制粘贴太累，二是AI默认做出来的界面总有一股蓝紫渐变、大圆角卡片的“AI作业味”。这篇带你换成国内免费的AI编程软件（Trae或VS Code配…
+- [**零基础15分钟：用国内免费AI搓出第一个能打开的网页（不用装软件）**](https://dsw.wyfcode.com/cards/199)  
+  很多人想试着用AI做网站，一上来就被装环境、配代理、写代码劝退了。其实第一步根本不用装任何软件，直接打开国内免费的DeepSeek或豆包网页版，把你想要的页面说清楚，它直接吐出一个单文件网页，存到桌面双击就能打…
 <!-- AUTO-SYNC:GUIDES:END -->
 
 ---
