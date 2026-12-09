@@ -2,9 +2,16 @@
 
 > 面向国内零基础学习者与独立开发者的实战索引：不讲空话，专注 **国内直连可用的免费 AI 建站工具、几十元一年的云主机避坑、1Panel 一键上线、Docker 自托管开源神器国内实测避坑** 与 **纯浏览器本地开发工具**。
 
+<!-- AUTO-SYNC:BADGES:START -->
 [![Live Portal](https://img.shields.io/badge/在线实战库-dsw.wyfcode.com-10b981?style=flat-square)](https://dsw.wyfcode.com/)
 [![Collections](https://img.shields.io/badge/系统专题-3%20套完整路线-f59e0b?style=flat-square)](https://dsw.wyfcode.com/collections)
+[![Guides](https://img.shields.io/badge/实战教程-13%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
 [![Local DevTools](https://img.shields.io/badge/纯本地工具-12%20款免登录-38bdf8?style=flat-square)](https://dsw.wyfcode.com/tools)
+<!-- AUTO-SYNC:BADGES:END -->
+
+<!-- AUTO-SYNC:UPDATED:START -->
+> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt)
+<!-- AUTO-SYNC:UPDATED:END -->
 
 ---
 
@@ -20,65 +27,28 @@
 
 ---
 
-## 🗺️ 快速导航（按你的当前阶段直接跳）
+## 🗺️ 系统专题与工具入口（自动同步）
 
-| 阶段 | 适合谁 | 直达专题 / 入口 |
-| :--- | :--- | :--- |
-| **01. 零基础用 AI 搓网站** | 没写过代码，想用国内免费 AI 做出完整网站 | [零基础用 AI 搓出能上线的网站（国内免费工具版）](https://dsw.wyfcode.com/collections/3) |
-| **02. 网站上线与便宜云主机** | 本地跑通了，想 0 元或几十元上线公网 + 域名 HTTPS | [个人网站上线与便宜云主机省钱避坑指南](https://dsw.wyfcode.com/collections/4) |
-| **03. 开源项目与 AI Skill** | 想用高星自托管神器 & AI Skill，被国内网络和报错折磨 | [开源项目与 AI Skill 国内无痛下载使用库](https://dsw.wyfcode.com/collections/5) |
-| **04. 日常纯本地开发小工具** | 需要 JSON / 时间戳 / 正则 / 二维码等，敏感数据不想上传服务器 | [12 款纯浏览器本地开发工具箱（免登录）](https://dsw.wyfcode.com/tools) |
-
----
-
-## 一、零基础用国内免费 AI 做出能用的网站
-
-> 对应系统专题：[零基础用 AI 搓出能上线的网站（国内免费工具版）](https://dsw.wyfcode.com/collections/3)
-
-- [纯小白防懵字典：用 AI 做网站绕不开的 12 个黑话大白话翻译（附黑框怎么打开）](https://dsw.wyfcode.com/cards/208)  
-  把「终端」「npm install」「localhost」「反向代理」「A 记录」等 12 个高频词用大白话讲透，附 Windows / Mac 打开终端图解。
-- [零基础 15 分钟：用国内免费 AI 搓出第一个能打开的网页（不用装软件）](https://dsw.wyfcode.com/cards/199)  
-  直接用国内免费的 DeepSeek / 豆包网页版生成单文件 HTML，双击即看，先拿到第一个正反馈。
-- [别再让 AI 做出一股“作业味”：用免费国产 IDE 改出好看界面和多套主题](https://dsw.wyfcode.com/cards/200)  
-  告别千篇一律的蓝紫渐变 AI 模板风，用免费国产 IDE 做好配色排版、多主题切换与手机端适配。
-- [从静态页到真网站：让 AI 帮你加上登录、数据库和后端不改崩的 5 条经验](https://dsw.wyfcode.com/cards/201)  
-  避免让 AI 一口气重写整个系统导致越改越崩，按 5 步稳稳加上注册登录与数据持久化。
+<!-- AUTO-SYNC:COLLECTIONS:START -->
+| 专题合集 | 内容说明 |
+| :--- | :--- |
+| [**零基础用AI搓出能上线的网站（国内免费工具版）**](https://dsw.wyfcode.com/collections/3) | 全用国内直接能开的免费AI工具和模型，从零做出第一个网页，改掉丑界面、做换肤和手机适配，最后加上登录和数据库。 |
+| [**个人网站上线与便宜云主机省钱避坑指南**](https://dsw.wyfcode.com/collections/4) | 先教0元白嫖上公网，再讲几十元一年的云主机选购与防续费坑，最后用 1Panel 点鼠标搞定域名和 HTTPS。 |
+| [**开源项目与AI Skill国内无痛下载使用库**](https://dsw.wyfcode.com/collections/5) | 解决国内 GitHub 打不开、Docker 报错与 AI Skill 配置问题，持续整理亲测顺手的开源工具清单。 |
+| [**12 款纯浏览器本地开发工具箱（免登录）**](https://dsw.wyfcode.com/tools) | JSON 格式化、时间戳、正则、二维码等，所有运算在浏览器本地完成，0 数据上传 |
+<!-- AUTO-SYNC:COLLECTIONS:END -->
 
 ---
 
-## 二、个人网站上线、便宜云主机与 1Panel 避坑
+## 📚 最新实战教程与开源项目国内避坑清单（按最新自动同步）
 
-> 对应系统专题：[个人网站上线与便宜云主机省钱避坑指南](https://dsw.wyfcode.com/collections/4)
-
-- [0 元上线！AI 搓出来的网页，3 分钟免费部署到公网（国内访问快、免买服务器）](https://dsw.wyfcode.com/cards/202)  
-  纯前端展示页、简历页、小工具站根本不用花钱买服务器，3 分钟免费挂公网访问。
-- [带后端的网站怎么选服务器？个人几十块一年的云主机选购与避坑清单](https://dsw.wyfcode.com/cards/203)  
-  理清 ECS、轻量应用服务器、突发性能、带宽流量包差异，避开第二年天价续费坑。
-- [小白也能跑通的服务器上线流程：1Panel 免费面板 + 域名 + HTTPS 一键搞定](https://dsw.wyfcode.com/cards/204)  
-  告别手敲几百行 Nginx 配置，用国产开源免费的 1Panel 面板点鼠标装 Docker、反代前后端、自动续签 HTTPS 绿锁与定时备份。
+<!-- AUTO-SYNC:GUIDES:START -->
+- 等待首次 GitHub Actions 自动同步...
+<!-- AUTO-SYNC:GUIDES:END -->
 
 ---
 
-## 三、高星开源项目 & AI Skill 国内无痛使用库
-
-> 对应系统专题：[开源项目与 AI Skill 国内无痛下载使用库](https://dsw.wyfcode.com/collections/5)
-
-### 基础避坑与精选清单
-- [AI 编程效率翻倍的秘密：大白话讲懂什么是 Skill，小白 3 分钟装好第一个](https://dsw.wyfcode.com/cards/205)
-- [GitHub 打不开、下载慢、装完报错？国内无痛用开源项目与 Skill 避坑指南](https://dsw.wyfcode.com/cards/206)
-- [个人做网站亲测顺手的 5 类免费开源工具与 AI Skill 清单（持续补充）](https://dsw.wyfcode.com/cards/207)
-
-### 热门自托管开源神器 & Skill 国内实测笔记（持续更新）
-- [Stirling-PDF：自建开源 PDF 工具箱，50+ 工具文档不出内网](https://dsw.wyfcode.com/cards/227)  
-  GitHub 近 10 万 Star，含 `docker-compose.yml`、小内存轻量版选择、中文 OCR 语言包与 Nginx 413 上传限制避坑。
-- [Uptime Kuma 自托管监控：Docker 五分钟搭起站点宕机告警，替代 UptimeRobot](https://dsw.wyfcode.com/cards/228)  
-  GitHub 9.5 万 Star，含国内 Telegram 不通改 SMTP / Gotify 推送提醒、Docker 一手部署命令与防踩仿冒官网提示。
-- [academy-guide：让 Claude 回答完再精准推荐 Academy 课程](https://dsw.wyfcode.com/cards/229)  
-  来自 `anthropics/skills` 官方仓库的实用 Claude Skill 解析与安装方法。
-
----
-
-## 四、国内开发高频加速与排错速查（可直接复制）
+## ⚡ 国内开发高频加速与排错速查（可直接复制）
 
 ### 1. npm / pnpm 切换国内镜像源
 ```bash
