@@ -5,12 +5,12 @@
 <!-- AUTO-SYNC:BADGES:START -->
 [![Live Portal](https://img.shields.io/badge/在线实战库-dsw.wyfcode.com-10b981?style=flat-square)](https://dsw.wyfcode.com/)
 [![Collections](https://img.shields.io/badge/系统专题-3%20套完整路线-f59e0b?style=flat-square)](https://dsw.wyfcode.com/collections)
-[![Guides](https://img.shields.io/badge/实战教程-13%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
+[![Guides](https://img.shields.io/badge/实战教程-18%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
 [![Local DevTools](https://img.shields.io/badge/纯本地工具-12%20款免登录-38bdf8?style=flat-square)](https://dsw.wyfcode.com/tools)
 <!-- AUTO-SYNC:BADGES:END -->
 
 <!-- AUTO-SYNC:UPDATED:START -->
-> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-09 09:26 CST
+> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-10 23:02 CST
 <!-- AUTO-SYNC:UPDATED:END -->
 
 ---
@@ -43,6 +43,16 @@
 ## 📚 最新实战教程与开源项目国内避坑清单（按最新自动同步）
 
 <!-- AUTO-SYNC:GUIDES:START -->
+- [**claude-api（AI Skill）**](https://dsw.wyfcode.com/cards/245)  
+  来自开源仓库 anthropics/skills 的 claude-api 技能定义（SKILL.md）
+- [**Glance 自托管仪表盘：把 RSS/视频/行情等 feeds 聚合到一屏**](https://dsw.wyfcode.com/cards/244)  
+  Glance 是 AGPL-3.0 开源自托管仪表盘，可把 RSS、Hacker News、Reddit、YouTube/Twitch、天气、行情、版本发布等 feeds 聚合到一个页面。适合国内站长、独立开发…
+- [**Memos：开源自托管时间线笔记，碎片想法存放在自己手里**](https://dsw.wyfcode.com/cards/243)  
+  Memos 是一款基于 MIT 协议开源的轻量笔记应用，你可以把它理解成一个私人微博或碎片想法收集箱：所有随手记的念头都按时间线排列，随时回顾。它采用自托管方式，数据完全存放在自己的服务器上，哪些内容私密、哪些…
+- [**Coolify：开源自托管 PaaS，替代 Vercel/Heroku 部署到自己服务器**](https://dsw.wyfcode.com/cards/231)  
+  Coolify 是 Apache-2.0 开源自托管 PaaS，被视作 Vercel、Heroku、Netlify 的替代方案。它让你在自己掌控的 VPS、裸机、树莓派甚至旧笔记本上，获得接近托管云平台的体验…
+- [**Netdata v2.13.0：轻量实时全栈可观测性监控台**](https://dsw.wyfcode.com/cards/230)  
+  Netdata 是 GPL-3.0 开源的全栈可观测性平台，把指标、日志、追踪、流量、拓扑收进一个控制台：覆盖基础设施、容器/K8s、APM（OpenTelemetry 链路与 RED 指标）、网络性能（SNM…
 - [**academy-guide：让 Claude 回答完再精准推荐 Academy 课程**](https://dsw.wyfcode.com/cards/229)  
   academy-guide 是 anthropics/skills 仓库中的 Claude 技能，用于在用户询问 Claude 或 Claude 产品「怎么用、如何入门、能做什么」时，于正常回答末尾顺带推荐 C…
 - [**Uptime Kuma 自托管监控：Docker 五分钟搭起站点宕机告警，替代 UptimeRobot**](https://dsw.wyfcode.com/cards/228)  
