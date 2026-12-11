@@ -5,12 +5,12 @@
 <!-- AUTO-SYNC:BADGES:START -->
 [![Live Portal](https://img.shields.io/badge/在线实战库-dsw.wyfcode.com-10b981?style=flat-square)](https://dsw.wyfcode.com/)
 [![Collections](https://img.shields.io/badge/系统专题-3%20套完整路线-f59e0b?style=flat-square)](https://dsw.wyfcode.com/collections)
-[![Guides](https://img.shields.io/badge/实战教程-18%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
+[![Guides](https://img.shields.io/badge/实战教程-21%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
 [![Local DevTools](https://img.shields.io/badge/纯本地工具-12%20款免登录-38bdf8?style=flat-square)](https://dsw.wyfcode.com/tools)
 <!-- AUTO-SYNC:BADGES:END -->
 
 <!-- AUTO-SYNC:UPDATED:START -->
-> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-10 23:02 CST
+> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-12 00:04 CST
 <!-- AUTO-SYNC:UPDATED:END -->
 
 ---
@@ -43,6 +43,12 @@
 ## 📚 最新实战教程与开源项目国内避坑清单（按最新自动同步）
 
 <!-- AUTO-SYNC:GUIDES:START -->
+- [**docx（AI Skill）：让 AI 稳定生成、编辑与解析 Word 文档**](https://dsw.wyfcode.com/cards/253)  
+  这是来自开源仓库 anthropics/skills 的 docx 技能定义（SKILL.md），专门教 AI 如何处理 Word 文档与模板。当你要写报告、备忘录、信函，或需要目录、页码、页眉、表格等专业排版…
+- [**Dashy：自托管个人仪表盘，自建服务统一入口与状态监控**](https://dsw.wyfcode.com/cards/252)  
+  Dashy 是 lissy93 开源的 MIT 协议自托管个人仪表盘，适合把 NAS、VPS 上零散的自建服务（面板、网盘、博客、监控等）归拢成一个漂亮的导航首页。它内置服务状态检测、小组件（widgets）…
+- [**NanoClaw：自托管常驻 AI 助手，每个智能体独立容器隔离**](https://dsw.wyfcode.com/cards/251)  
+  NanoClaw 是开源自托管的常驻 AI 助手，主打“小到能读懂”：一个进程、少量源文件，没有微服务和几十个配置文件。每个智能体运行在独立 Linux 容器里，只能看到你明确挂载的目录，靠操作系统级隔离而非应…
 - [**claude-api（AI Skill）**](https://dsw.wyfcode.com/cards/245)  
   来自开源仓库 anthropics/skills 的 claude-api 技能定义（SKILL.md）
 - [**Glance 自托管仪表盘：把 RSS/视频/行情等 feeds 聚合到一屏**](https://dsw.wyfcode.com/cards/244)  
