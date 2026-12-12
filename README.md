@@ -5,12 +5,12 @@
 <!-- AUTO-SYNC:BADGES:START -->
 [![Live Portal](https://img.shields.io/badge/在线实战库-dsw.wyfcode.com-10b981?style=flat-square)](https://dsw.wyfcode.com/)
 [![Collections](https://img.shields.io/badge/系统专题-3%20套完整路线-f59e0b?style=flat-square)](https://dsw.wyfcode.com/collections)
-[![Guides](https://img.shields.io/badge/实战教程-21%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
+[![Guides](https://img.shields.io/badge/实战教程-24%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
 [![Local DevTools](https://img.shields.io/badge/纯本地工具-12%20款免登录-38bdf8?style=flat-square)](https://dsw.wyfcode.com/tools)
 <!-- AUTO-SYNC:BADGES:END -->
 
 <!-- AUTO-SYNC:UPDATED:START -->
-> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-12 00:04 CST
+> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-12 23:22 CST
 <!-- AUTO-SYNC:UPDATED:END -->
 
 ---
@@ -43,6 +43,12 @@
 ## 📚 最新实战教程与开源项目国内避坑清单（按最新自动同步）
 
 <!-- AUTO-SYNC:GUIDES:START -->
+- [**frontend-design：让 AI 写的前端界面告别模板感**](https://dsw.wyfcode.com/cards/261)  
+  这是开源仓库 anthropics/skills 中的 frontend-design 技能定义（SKILL.md）。它把 AI 设定为一家设计工作室的设计主管，要求先明确产品主题、受众和页面核心任务，再围绕该…
+- [**Appwrite 开源自托管云：一站式补齐登录、数据库、存储与函数**](https://dsw.wyfcode.com/cards/260)  
+  Appwrite 是面向开发者与 AI 智能体的开源自托管云平台，把用户认证、数据库、文件存储、无服务器函数、静态站点托管、消息推送、实时订阅与边缘防火墙打包成一套后端。适合想快速搭 MVP 的独立开发者、需要…
+- [**linkding：极简快速的自托管书签管理器，Docker 一键部署**](https://dsw.wyfcode.com/cards/259)  
+  linkding 是一款开源自托管书签管理器（MIT 协议），设计理念是极简、加载快、部署省心，官方直接提供 Docker 部署方式。它适合不想把收藏夹交给第三方浏览器云同步的站长、独立开发者和注重隐私的用户：…
 - [**docx（AI Skill）：让 AI 稳定生成、编辑与解析 Word 文档**](https://dsw.wyfcode.com/cards/253)  
   这是来自开源仓库 anthropics/skills 的 docx 技能定义（SKILL.md），专门教 AI 如何处理 Word 文档与模板。当你要写报告、备忘录、信函，或需要目录、页码、页眉、表格等专业排版…
 - [**Dashy：自托管个人仪表盘，自建服务统一入口与状态监控**](https://dsw.wyfcode.com/cards/252)  
