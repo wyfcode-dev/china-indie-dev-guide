@@ -5,12 +5,12 @@
 <!-- AUTO-SYNC:BADGES:START -->
 [![Live Portal](https://img.shields.io/badge/在线实战库-dsw.wyfcode.com-10b981?style=flat-square)](https://dsw.wyfcode.com/)
 [![Collections](https://img.shields.io/badge/系统专题-3%20套完整路线-f59e0b?style=flat-square)](https://dsw.wyfcode.com/collections)
-[![Guides](https://img.shields.io/badge/实战教程-24%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
+[![Guides](https://img.shields.io/badge/实战教程-30%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
 [![Local DevTools](https://img.shields.io/badge/纯本地工具-12%20款免登录-38bdf8?style=flat-square)](https://dsw.wyfcode.com/tools)
 <!-- AUTO-SYNC:BADGES:END -->
 
 <!-- AUTO-SYNC:UPDATED:START -->
-> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-12 23:22 CST
+> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-14 23:16 CST
 <!-- AUTO-SYNC:UPDATED:END -->
 
 ---
@@ -43,6 +43,18 @@
 ## 📚 最新实战教程与开源项目国内避坑清单（按最新自动同步）
 
 <!-- AUTO-SYNC:GUIDES:START -->
+- [**pdf 技能：让 AI 稳定处理 PDF 合并拆分、表格提取与 OCR**](https://dsw.wyfcode.com/cards/277)  
+  这是开源仓库 anthropics/skills 中的 pdf 技能定义（SKILL.md），专治 AI 处理 PDF 时“乱写命令、结果不可复现”的毛病。它覆盖读取并抽取文本与表格、多文件合并、按页拆分、旋转…
+- [**Dokku：用 Docker 自建轻量 PaaS，一条命令管应用全生命周期**](https://dsw.wyfcode.com/cards/276)  
+  Dokku 是一个基于 Docker 的开源 PaaS，帮你在一台服务器上完成应用的构建、发布、运行与生命周期管理。适合想摆脱复杂 K8s、又需要类似 Heroku 体验的国内站长和独立开发者：用 git pu…
+- [**homepage：高度可定制个人导航首页与应用仪表盘，Docker 一键部署**](https://dsw.wyfcode.com/cards/275)  
+  homepage 是一款开源、高度可定制的起始页 / 应用仪表盘。它通过 Docker 镜像部署，能自动读取 Docker 容器状态，并集成各类服务的 API，把常用入口、运行状态与监控信息集中展示在同一页面…
+- [**mcp-builder：让 AI 按规范流程生成高质量 MCP 服务器**](https://dsw.wyfcode.com/cards/269)  
+  mcp-builder 是开源仓库 anthropics/skills 中的一份 SKILL.md 技能定义，专门指导 AI 构建高质量的 MCP（Model Context Protocol）服务器，让大模型…
+- [**CasaOS：一条脚本搭起开源个人云，把 Docker 变成家用网盘面板**](https://dsw.wyfcode.com/cards/268)  
+  CasaOS 是 IceWhale 开源的个人云系统，遵循 Apache-2.0 协议，当前版本 v0.4.15。它在主机上提供一套 Web 桌面、文件管理和 Docker 应用商店，把网盘、影音库、下载器等常…
+- [**ToolJet：开源低代码平台，Docker 一键部署内部工具与 AI 应用**](https://dsw.wyfcode.com/cards/267)  
+  ToolJet 是 ToolJet AI 的开源底座，一个面向企业内部工具的低代码/应用生成平台。它能快速搭出管理后台、数据看板、业务系统、工作流与 AI Agent，既可用可视化编辑器拖拉拽，也能直接写提示词…
 - [**frontend-design：让 AI 写的前端界面告别模板感**](https://dsw.wyfcode.com/cards/261)  
   这是开源仓库 anthropics/skills 中的 frontend-design 技能定义（SKILL.md）。它把 AI 设定为一家设计工作室的设计主管，要求先明确产品主题、受众和页面核心任务，再围绕该…
 - [**Appwrite 开源自托管云：一站式补齐登录、数据库、存储与函数**](https://dsw.wyfcode.com/cards/260)  
