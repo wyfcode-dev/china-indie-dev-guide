@@ -5,12 +5,12 @@
 <!-- AUTO-SYNC:BADGES:START -->
 [![Live Portal](https://img.shields.io/badge/在线实战库-dsw.wyfcode.com-10b981?style=flat-square)](https://dsw.wyfcode.com/)
 [![Collections](https://img.shields.io/badge/系统专题-3%20套完整路线-f59e0b?style=flat-square)](https://dsw.wyfcode.com/collections)
-[![Guides](https://img.shields.io/badge/实战教程-30%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
+[![Guides](https://img.shields.io/badge/实战教程-35%20篇持续更新-6366f1?style=flat-square)](https://dsw.wyfcode.com/)
 [![Local DevTools](https://img.shields.io/badge/纯本地工具-12%20款免登录-38bdf8?style=flat-square)](https://dsw.wyfcode.com/tools)
 <!-- AUTO-SYNC:BADGES:END -->
 
 <!-- AUTO-SYNC:UPDATED:START -->
-> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-14 23:16 CST
+> 🔄 本清单由 GitHub Actions 每日自动同步自 [`dsw.wyfcode.com/llms.txt`](https://dsw.wyfcode.com/llms.txt) · 最近同步：2026-12-17 14:53 CST
 <!-- AUTO-SYNC:UPDATED:END -->
 
 ---
@@ -43,6 +43,16 @@
 ## 📚 最新实战教程与开源项目国内避坑清单（按最新自动同步）
 
 <!-- AUTO-SYNC:GUIDES:START -->
+- [**gatus：面向开发者的自动化状态页，带告警与故障事件记录**](https://dsw.wyfcode.com/cards/299)  
+  gatus 是一款面向开发者的自动化状态页工具，用声明式配置描述要监控的接口与服务，自动生成对外可访问的状态页，并支持告警推送与故障事件（incident）记录。适合自建站点、独立开发者和运维同学用它盯住 AP…
+- [**webapp-testing：用 Playwright 让 AI 自动测试本地 Web 应用**](https://dsw.wyfcode.com/cards/293)  
+  webapp-testing 是 anthropics/skills 仓库中的开源 AI Skill，让 Claude Code、Cursor、Trae、OpenClaw 等支持 AgentSkills 规范的…
+- [**TREK开源旅行规划器：实时协作行程与预算一站式管理**](https://dsw.wyfcode.com/cards/292)  
+  TREK 是一款开源的旅行规划工具，面向需要协同做行程的旅行者和独立开发者。它整合了实时协作、预订记录、预算管理、打包清单、旅行日志、离线 PWA 和 SSO 登录，并内置全球地点搜索与路线规划；同时提供 AI…
+- [**Dokploy：开源版 Vercel、Netlify、Heroku，自托管应用一键部署**](https://dsw.wyfcode.com/cards/284)  
+  Dokploy 是 GitHub 上的开源项目，定位为 Vercel、Netlify、Heroku 的开源替代方案，帮助你把自己的服务器变成部署平台。适合想摆脱第三方托管限流、按量计费和数据外流的国内站长与独立…
+- [**Dockge：自托管 docker compose.yaml 可视化堆栈管理器**](https://dsw.wyfcode.com/cards/283)  
+  Dockge 是一个自托管的 Docker Compose 堆栈管理工具，提供清爽易用的 Web 界面，可创建、编辑、启动、停止和监控 compose.yaml 堆栈。适合已使用 Docker 部署服务的站长和…
 - [**pdf 技能：让 AI 稳定处理 PDF 合并拆分、表格提取与 OCR**](https://dsw.wyfcode.com/cards/277)  
   这是开源仓库 anthropics/skills 中的 pdf 技能定义（SKILL.md），专治 AI 处理 PDF 时“乱写命令、结果不可复现”的毛病。它覆盖读取并抽取文本与表格、多文件合并、按页拆分、旋转…
 - [**Dokku：用 Docker 自建轻量 PaaS，一条命令管应用全生命周期**](https://dsw.wyfcode.com/cards/276)  
